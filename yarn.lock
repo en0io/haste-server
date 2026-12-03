@@ -935,7 +935,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fastify/static@npm:^10.1.0, @fastify/static@npm:^10.1.12":
+"@fastify/static@npm:^10.1.0":
   version: 10.1.12
   resolution: "@fastify/static@npm:10.1.12"
   dependencies:
@@ -947,6 +947,21 @@ __metadata:
     fastq: "npm:^1.17.1"
     glob: "npm:^14.0.0"
   checksum: 10/549ba37350ad602fbc96aead46ed77ceb34848db082016f453c9ad6530e7949f9b567b426380994edad0d443df8a701d2ed92a3f7e8944c64e1faac0db989e28
+  languageName: node
+  linkType: hard
+
+"@fastify/static@npm:^11.0.0":
+  version: 11.0.0
+  resolution: "@fastify/static@npm:11.0.0"
+  dependencies:
+    "@fastify/accept-negotiator": "npm:^2.0.0"
+    "@fastify/error": "npm:^4.0.0"
+    "@fastify/send": "npm:^4.2.0"
+    content-disposition: "npm:^3.0.0"
+    fastify-plugin: "npm:^6.0.0"
+    fastq: "npm:^1.17.1"
+    glob: "npm:^14.0.0"
+  checksum: 10/c80b180055c72d7871413218b1f7e16494eec1a5db69a5c671a28c3a4f7c49bcc5461a0ad253b1747c17e72b72094a952d33c84ed11d2d0e2c1a9336426837c1
   languageName: node
   linkType: hard
 
@@ -3496,7 +3511,7 @@ __metadata:
     "@aws-sdk/client-s3": "npm:^3.1179.0"
     "@fastify/rate-limit": "npm:^11.3.0"
     "@fastify/sensible": "npm:^6.0.8"
-    "@fastify/static": "npm:^10.1.12"
+    "@fastify/static": "npm:^11.0.0"
     "@fastify/swagger": "npm:^9.9.5"
     "@fastify/swagger-ui": "npm:^6.1.5"
     "@fastify/type-provider-typebox": "npm:^6.3.0"
